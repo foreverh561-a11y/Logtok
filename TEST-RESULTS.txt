@@ -1,0 +1,1 @@
+Previous local prototype: 7/7 synthetic DOM adapter tests passed. Android APK compilation and live TikTok compatibility not verified. The GitHub Actions workflow runs the adapter tests before attempting an APK build.
